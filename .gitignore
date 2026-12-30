@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# ChromaDB local storage & state
+chroma_db/
+cache_state.json
+
+# IDEs
+.vscode/
+.idea/
